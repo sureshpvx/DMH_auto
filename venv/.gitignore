@@ -1,0 +1,8 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Test output artifacts (if generated locally)
+audit_screenshots/
+doctor_audit_screenshots/
